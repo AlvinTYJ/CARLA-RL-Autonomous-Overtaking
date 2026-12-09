@@ -10,6 +10,15 @@ When the leading vehicle in an autonomous platoon suddenly stops, its followers 
 
 The project first establishes a single-agent PPO baseline, then extends the task to two cooperative followers using shared-policy PPO with centralized training and decentralized execution (CTDE). High-level learned decisions are combined with rule-based waypoint control and safety assistance.
 
+## Demo Videos
+
+The following demonstrations illustrate the stopped-leader overtaking scenario implemented in CARLA:
+
+- **Single-Agent PPO:** A follower vehicle overtakes a stopped leader and returns to its original lane.
+- **Multi-Agent RL:** Two follower vehicles coordinate overtaking and lane-return decisions.
+
+[Watch the project demonstrations](https://qr.generatorqr.com/3AF94hxc9)
+
 ## Key contributions
 
 - Developed a Gymnasium environment for stopped-leader overtaking and a PettingZoo parallel environment for cooperative platoon decisions.
