@@ -1,0 +1,28 @@
+Phase 1 Single-Agent PPO Baseline
+=================================
+
+Full checkpoint path:
+train_rl/rl_logs/run_20260428_215834/models/ppo_final.zip
+
+Training command used:
+py -3.7 .\train_rl.py --algorithm ppo --timesteps 50000 --save-freq 10000 --spawn-index 39 --target-speed 20 --max-steps 1000 --freeze-phase1-baseline
+
+Key settings:
+algorithm: ppo
+env_type: stop
+spawn_index: 39
+target_speed: 20.0
+max_steps: 1000
+timesteps: 50000
+learning_rate: 0.0003
+gamma: 0.99
+n_steps: 2048
+batch_size: 64
+n_epochs: 10
+save_freq: 10000
+
+Run log directory:
+train_rl/rl_logs/run_20260428_215834
+
+Frozen at:
+2026-04-28T22:12:05

@@ -1,0 +1,10 @@
+Phase 1 Evaluation Protocol
+
+Fixed evaluation seeds:
+0, 1, 2, 3, 4
+
+Fixed scenario:
+spawn_index: 39
+target_speed: 20
+max_steps: 600 for MARL/rule-based eval
+max_steps: 1000 for frozen single-agent PPO baseline record

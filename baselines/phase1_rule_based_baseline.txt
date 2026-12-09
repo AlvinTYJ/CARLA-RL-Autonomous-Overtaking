@@ -1,0 +1,30 @@
+Phase 1 Rule-Based Baseline
+===========================
+
+Run/config purpose:
+Rule-based baseline integration run for comparison against MARL. This is not MARL training.
+
+Command used:
+py -3.7 .\train_platoon_multi_rllib.py --num-followers 1 --follower-control rule_based --target-speed 20 --max-steps 600 --timesteps 1
+
+Key settings:
+num_followers: 1
+follower_control: rule_based
+target_speed: 20
+max_steps: 600
+timesteps: 1
+
+Run log directory:
+rllib_platoon_logs/run_20260428_225045
+
+Metrics file:
+rllib_platoon_logs/run_20260428_225045/metrics.jsonl
+
+Checkpoint path:
+rllib_platoon_logs/run_20260428_225045/checkpoint_final
+
+Observed result:
+Training/integration command completed. Final reported reward_mean was -3.3393.
+
+Frozen at:
+2026-04-28T22:52:00

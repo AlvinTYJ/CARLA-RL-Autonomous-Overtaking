@@ -1,0 +1,31 @@
+# Python bytecode and local environments
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+.venv310/
+
+# CARLA binaries and wheels belong in the official CARLA 0.9.15 package
+*.egg
+*.whl
+*.egg-info/
+.eggs/
+%temp%/
+
+# Training runs, checkpoints, and evaluation dumps
+rllib_platoon_logs/
+rl_logs/
+eval_platoon_marl_logs/
+*.pkl
+events.out.tfevents.*
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+*.log
